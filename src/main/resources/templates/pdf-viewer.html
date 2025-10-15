@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador de PDFs - TJBA Hackathon 2025</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #333;
+            font-size: 1.1em;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+
+        input[type="text"]:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .alert {
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        .alert-error {
+            background: #fee;
+            border-left: 4px solid #f44;
+            color: #c33;
+        }
+
+        .result-box {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .result-header {
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+
+        .result-header h2 {
+            color: #667eea;
+            font-size: 1.8em;
+        }
+
+        .metadata {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .meta-item {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+
+        .meta-label {
+            font-weight: 600;
+            color: #666;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .meta-value {
+            font-size: 1.1em;
+            color: #333;
+            word-break: break-all;
+        }
+
+        .text-content {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            border: 2px solid #e0e0e0;
+            max-height: 600px;
+            overflow-y: auto;
+            line-height: 1.8;
+            white-space: pre-wrap;
+            font-family: 'Courier New', monospace;
+            color: #333;
+        }
+
+        .text-content::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        .text-content::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        .text-content::-webkit-scrollbar-thumb {
+            background: #667eea;
+            border-radius: 10px;
+        }
+
+        .text-label {
+            font-weight: 600;
+            color: #667eea;
+            font-size: 1.2em;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .example {
+            background: #fff9e6;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .example-title {
+            font-weight: 600;
+            color: #ff8f00;
+            margin-bottom: 10px;
+        }
+
+        .example-path {
+            font-family: 'Courier New', monospace;
+            background: white;
+            padding: 10px;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>📄 Visualizador de PDFs</h1>
+        <p>Sistema de Extração de Jurisprudências - Hackathon TJBA 2025</p>
+        <p style="font-size: 0.9em; margin-top: 10px;">TechSuits Team</p>
+    </div>
+
+    <div class="content">
+        <div th:if="${error}" class="alert alert-error">
+            ⚠️ <strong>Erro:</strong> <span th:text="${error}"></span>
+        </div>
+
+        <form action="/view/result" method="get">
+            <div class="form-group">
+                <label for="path">📂 Caminho do Arquivo PDF:</label>
+                <input type="text"
+                       id="path"
+                       name="path"
+                       placeholder="/home/usuario/documentos/arquivo.pdf"
+                       th:value="${path}"
+                       required>
+            </div>
+            <button type="submit" class="btn">🚀 Extrair Texto</button>
+        </form>
+
+        <div class="example">
+            <div class="example-title">💡 Exemplos de caminhos:</div>
+            <div class="example-path">Linux: /home/usuario/Documentos/processo.pdf</div>
+            <div class="example-path">Windows: C:\Users\Usuario\Documentos\processo.pdf</div>
+        </div>
+
+        <div th:if="${text}" class="result-box">
+            <div class="result-header">
+                <h2>✅ Extração Concluída</h2>
+            </div>
+
+            <div class="metadata">
+                <div class="meta-item">
+                    <div class="meta-label">📄 Nome do Arquivo</div>
+                    <div class="meta-value" th:text="${filename}"></div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">📊 Tamanho do Texto</div>
+                    <div class="meta-value" th:text="${textLength} + ' caracteres'"></div>
+                </div>
+                <div class="meta-item">
+                    <div class="meta-label">🔐 Hash SHA-256</div>
+                    <div class="meta-value" th:text="${sha256}" style="font-size: 0.8em;"></div>
+                </div>
+            </div>
+
+            <span class="text-label">📝 Texto Extraído:</span>
+            <div class="text-content" th:text="${text}"></div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

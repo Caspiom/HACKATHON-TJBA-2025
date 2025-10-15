@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="004ad43f-6475-4599-a142-7fca3e23df72" name="Changes" comment="add PDF storage configuration and update application properties for PDF paths">
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/GUIA_TESTES_COMPLETO.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Hackathon_TJBA_2025.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/ENDPOINTS.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/MIGRACAO_API_REAL.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/eslint.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/components/ApiTestPanel.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/components/JurisprudenceList.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/services/api.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/src/services/jurisprudenceService.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/frontend/vite.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scrapper/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scrapper/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/api/JurisprudenceController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/api/MLController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/api/MLTrainingController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/api/dto/JurisprudenceResultDTO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/ml/HybridCategorizer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/ml/MLCategorizer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/ml/ModelTrainingService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/ml/NaiveBayesClassifier.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/ml/TFIDFVectorizer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/vector/JurisprudenceDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/vector/JurisprudenceDocumentRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/config/CorsConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/db/migration/V3__create_jurisprudence_documents.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/api/PdfExtractionController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/api/PdfExtractionController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/api/ValidationController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/api/ValidationController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/pipeline/DocumentIndexingService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/pipeline/DocumentIndexingService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/vector/VectorStoreService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/ai/vector/VectorStoreService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/config/PdfStorageConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/TechSuits/Hackathon_TJBA_2025/config/PdfStorageConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="MaViniciusDev &lt;marcelovldgomes@outlook.com&gt;" />
+      </list>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;MaViniciusDev&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/MaViniciusDev/Hackathon_TJBA_2025.git&quot;,
+    &quot;accountId&quot;: &quot;87a83da3-5ec8-421f-99b6-dd6ed521948d&quot;
+  }
+}</component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="ProjectErrors" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="33u0xcpzlBa8QKhrjmzespxWV7F" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "SHELLCHECK.PATH": "/home/mavigo/.local/share/JetBrains/IntelliJIdea2025.2/Shell Script/shellcheck",
+    "Spring Boot.App.executor": "Run",
+    "Spring Boot.HackathonTjba2025Application.executor": "Run",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/mavigo/Projetos/Hackathon_TJBA_2025",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "postgresql"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/scrapper" />
+      <recent name="$PROJECT_DIR$/frontend" />
+      <recent name="$PROJECT_DIR$/data/pdfs/raw" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="HackathonTjba2025Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="Hackathon_TJBA_2025" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.TechSuits.Hackathon_TJBA_2025.HackathonTjba2025Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.26830.84" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.26830.84" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="004ad43f-6475-4599-a142-7fca3e23df72" name="Changes" comment="" />
+      <created>1760151896976</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1760151896976</updated>
+      <workItem from="1760151899961" duration="839000" />
+      <workItem from="1760152753968" duration="56000" />
+      <workItem from="1760152814247" duration="92000" />
+      <workItem from="1760152921530" duration="970000" />
+      <workItem from="1760153908083" duration="1296000" />
+      <workItem from="1760156872305" duration="925000" />
+      <workItem from="1760157892599" duration="1884000" />
+      <workItem from="1760183966238" duration="2449000" />
+      <workItem from="1760200556577" duration="8926000" />
+      <workItem from="1760216073314" duration="440000" />
+      <workItem from="1760216526767" duration="1614000" />
+      <workItem from="1760218574845" duration="1018000" />
+      <workItem from="1760219621898" duration="1927000" />
+      <workItem from="1760233925997" duration="2041000" />
+      <workItem from="1760235986574" duration="2767000" />
+      <workItem from="1760238774639" duration="1549000" />
+      <workItem from="1760240334776" duration="633000" />
+      <workItem from="1760267119821" duration="1423000" />
+      <workItem from="1760268689357" duration="1091000" />
+      <workItem from="1760269798977" duration="2487000" />
+      <workItem from="1760273066511" duration="8290000" />
+      <workItem from="1760282343433" duration="3241000" />
+    </task>
+    <task id="LOCAL-00001" summary="initialize project structure with Maven and Spring Boot configuration">
+      <option name="closed" value="true" />
+      <created>1760158070857</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1760158070857</updated>
+    </task>
+    <task id="LOCAL-00002" summary="add DTOs for PDF processing and extraction responses, and implement PdfExtractionController">
+      <option name="closed" value="true" />
+      <created>1760221622298</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1760221622298</updated>
+    </task>
+    <task id="LOCAL-00003" summary="add PDF storage configuration and update application properties for PDF paths">
+      <option name="closed" value="true" />
+      <created>1760238210517</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1760238210517</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CHECK_CODE_CLEANUP_BEFORE_PROJECT_COMMIT" value="true" />
+    <MESSAGE value="initialize project structure with Maven and Spring Boot configuration" />
+    <MESSAGE value="add DTOs for PDF processing and extraction responses, and implement PdfExtractionController" />
+    <MESSAGE value="add PDF storage configuration and update application properties for PDF paths" />
+    <option name="LAST_COMMIT_MESSAGE" value="add PDF storage configuration and update application properties for PDF paths" />
+    <option name="OPTIMIZE_IMPORTS_BEFORE_PROJECT_COMMIT" value="true" />
+    <option name="REFORMAT_BEFORE_PROJECT_COMMIT" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint type="java-exception">
+          <properties class="org.springframework.beans.factory.BeanCreationException" package="org.springframework.beans.factory" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
